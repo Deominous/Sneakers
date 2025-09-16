@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paul Sneakers</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="overlay" class="overlay hidden"></div>
+    <header class="header">
+      <div class="left">
+        <button id="openMenu" class="icon-btn">
+          <img src="images/icon-menu.svg" alt="Menu" />
+        </button>
+        <img src="images/logo.svg" alt="Logo" class="logo" />
+        <nav id="mainNav" class="nav">
+          <button id="closeMenu" class="icon-btn close">
+            <img src="images/icon-close.svg" alt="Close" />
+          </button>
+          <a href="#">Collections</a>
+          <a href="#">Men</a>
+          <a href="#">Women</a>
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+      <div class="right">
+        <button id="cartBtn" class="icon-btn">
+          <img src="images/icon-cart.svg" alt="Cart" />
+          <span id="cartBadge" class="badge hidden">0</span>
+        </button>
+        <img src="images/image-avatar.png" alt="Avatar" class="avatar" />
+      </div>
+    </header>
+    <div id="cartPanel" class="cart hidden">
+      <h3>Cart</h3>
+      <div id="cartContent" class="cart-content empty">
+        <p class="empty-msg">Your cart is empty.</p>
+        <div id="cartItems"></div>
+        <button id="checkoutBtn" class="btn hidden">Checkout</button>
+      </div>
+    </div>
+    <main class="container">
+      <section class="gallery">
+        <div class="main-img-wrapper">
+          <img
+            id="mainImage"
+            src="images/image-product-1.jpg"
+            alt="Sneaker"
+            class="main-img"
+          />
+          <button id="prevImg" class="nav-btn prev">
+            <img src="images/icon-previous.svg" alt="Prev" />
+          </button>
+          <button id="nextImg" class="nav-btn next">
+            <img src="images/icon-next.svg" alt="Next" />
+          </button>
+        </div>
+        <div id="thumbRow" class="thumb-row">
+          <img
+            src="images/image-product-1-thumbnail.jpg"
+            class="thumb selected"
+            data-index="0"
+            alt="Thumb 1"
+          />
+          <img
+            src="images/image-product-2-thumbnail.jpg"
+            class="thumb"
+            data-index="1"
+            alt="Thumb 2"
+          />
+          <img
+            src="images/image-product-3-thumbnail.jpg"
+            class="thumb"
+            data-index="2"
+            alt="Thumb 3"
+          />
+          <img
+            src="images/image-product-4-thumbnail.jpg"
+            class="thumb"
+            data-index="3"
+            alt="Thumb 4"
+          />
+        </div>
+      </section>
+      <section class="details">
+        <h4 class="brand">SNEAKER COMPANY</h4>
+        <h1 class="title">Fall Limited Edition Sneakers</h1>
+        <p class="desc">
+          These low-profile sneakers are your perfect casual wear companion.
+          Featuring a durable rubber outer sole, they’ll withstand everything
+          the weather can offer.
+        </p>
+        <div class="price-box">
+          <span class="price">$125.00</span>
+          <span class="discount">50%</span>
+          <span class="old-price">$250.00</span>
+        </div>
+        <div class="actions">
+          <div class="qty-box">
+            <button id="decrease" class="qty-btn">-</button>
+            <span id="quantity">1</span>
+            <button id="increase" class="qty-btn">+</button>
+          </div>
+          <button id="addToCart" class="btn primary">
+            <img src="images/icon-cart.svg" alt="Cart" /> Add to cart
+          </button>
+        </div>
+      </section>
+    </main>
+    <div id="lightbox" class="lightbox hidden">
+      <button id="closeLightbox" class="icon-btn close">
+        <img src="images/icon-close.svg" alt="Close" />
+      </button>
+      <div class="lb-main">
+        <button id="lbPrev" class="nav-btn prev">
+          <img src="images/icon-previous.svg" alt="Prev" />
+        </button>
+        <img
+          id="lbImage"
+          src="images/image-product-1.jpg"
+          alt="Lightbox"
+          class="main-img"
+        />
+        <button id="lbNext" class="nav-btn next">
+          <img src="images/icon-next.svg" alt="Next" />
+        </button>
+      </div>
+      <div id="lbThumbs" class="thumb-row">
+        <img
+          src="images/image-product-1-thumbnail.jpg"
+          class="thumb selected"
+          data-index="0"
+          alt="Thumb 1"
+        />
+        <img
+          src="images/image-product-2-thumbnail.jpg"
+          class="thumb"
+          data-index="1"
+          alt="Thumb 2"
+        />
+        <img
+          src="images/image-product-3-thumbnail.jpg"
+          class="thumb"
+          data-index="2"
+          alt="Thumb 3"
+        />
+        <img
+          src="images/image-product-4-thumbnail.jpg"
+          class="thumb"
+          data-index="3"
+          alt="Thumb 4"
+        />
+      </div>
+    </div>
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Okonkwo Paul</a>.
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

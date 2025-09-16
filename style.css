@@ -1,0 +1,257 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Kumbh Sans', sans-serif;
+}
+body {
+  font-size: 16px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid  hsl(25, 100%, 94%);
+  position: relative;
+}
+.logo {
+  margin: 0 1rem;
+}
+.nav {
+  display: flex;
+  gap: 1.5rem;
+}
+.nav a {
+  text-decoration: none;
+  color:  hsl(219, 9%, 45%);
+  font-weight: 400;
+}
+.nav.open {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #fff;
+  height: 100%;
+  flex-direction: column;
+  padding: 2rem;
+  z-index: 10;
+}
+.nav .close {
+  display: none;
+  margin-bottom: 2rem;
+}
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.avatar {
+  width: 40px;
+  border-radius: 50%;
+  margin-left: 1.5rem;
+  cursor: pointer;
+}
+.badge {
+  background: hsl(26, 100%, 55%);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.hidden {
+  display: none !important;
+}
+
+.overlay {
+  background: hsl(0, 0%, 0%);
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  opacity: 75%;
+}
+
+.cart {
+  position: absolute;
+  top: 70px;
+  right: 20px;
+  width: 300px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  padding: 1rem;
+  z-index: 20;
+}
+.cart h3 {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+.cart-content.empty .btn {
+  display: none;
+}
+.empty-msg {
+  text-align: center;
+  color: hsl(219, 9%, 45%);
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 2rem;
+}
+.gallery {
+  position: relative;
+}
+.main-img {
+  width: 100%;
+  border-radius: 10px;
+}
+.thumb-row {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.thumb {
+  width: 80px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.thumb.selected {
+  border: 2px solid hsl(26, 100%, 55%);
+  opacity: 0.4;
+}
+
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border-radius: 50%;
+  padding: 0.5rem;
+  border: none;
+  cursor: pointer;
+}
+.prev {
+  left: 10px;
+}
+.next {
+  right: 10px;
+}
+
+.details .brand {
+  color: hsl(219, 9%, 45%);
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+.details .title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.details .desc {
+  color: hsl(219, 9%, 45%);
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+.price-box {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.price {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.discount {
+  background: hsl(220, 13%, 13%);
+  color: whitesmoke;
+  padding: 0.2rem 0.5rem;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.old-price {
+  text-decoration: line-through;
+  color: hsl(220, 14%, 55%);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.qty-box {
+  display: flex;
+  align-items: center;
+  background: hsl(223, 64%, 98%);
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  gap: 1rem;
+}
+.qty-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: hsl(26, 100%, 55%);
+}
+.btn {
+  background: hsl(26, 100%, 55%);
+  color: #fff;
+  border: none;
+  padding: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: bold;
+}
+.btn.primary:hover {
+  opacity: 0.8;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+.lightbox .main-img {
+  max-width: 400px;
+}
+.lightbox .thumb-row {
+  margin-top: 1rem;
+}
+.lightbox .close {
+  align-self: flex-end;
+  margin: 1rem;
+}
+
+@media (min-width: 900px) {
+  .container {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+  .nav .close {
+    display: none;
+  }
+  #openMenu {
+    display: none;
+  }
+  .nav {
+    position: static;
+    flex-direction: row;
+  }
+}
